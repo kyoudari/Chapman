@@ -1,4 +1,263 @@
-﻿<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Chapman</title></head>
-<body style="font-family:system-ui;background:#0b0709;color:#eee;padding:40px">
-<h1>Chapman</h1><p>Каталог скинов для ROB RUN. Скачать приложение: <a style="color:#ff8a92" href="https://github.com/kyoudari/Chapman/releases/latest">Releases</a>.</p>
-</body></html>
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chapman — косметика для ROB RUN</title>
+  <meta name="description" content="Chapman — приложение с косметикой для ROB RUN: гардероб, прицел, трассеры, ганпак, HUD, графика и небо. Скачать для Windows.">
+  <meta name="theme-color" content="#070608">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <img src="icon.png" alt="">
+      <span>CHAPMAN<small>ДЛЯ ROB RUN</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#features">Возможности</a>
+      <a href="#showcase">Скриншоты</a>
+      <a href="#install">Установка</a>
+      <a href="#faq">FAQ</a>
+      <a class="gh" href="https://github.com/kyoudari/Chapman" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div>
+      <p class="kicker">Косметика для ROB RUN</p>
+      <h1>Chap<em>man</em></h1>
+      <p class="lead">
+        Гардероб, прицел, эффекты, ганпак и графика для ROB RUN — в одном приложении.
+        Всё клиентское: другие игроки этого не видят.
+      </p>
+      <div class="download-row">
+        <a class="btn primary" id="download" href="https://github.com/kyoudari/Chapman/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
+          Скачать для Windows
+        </a>
+        <a class="btn ghost" href="#install">Как установить</a>
+      </div>
+      <div class="meta">
+        <span class="dot"></span>
+        <span id="version">Версия 1.0.45</span>
+        <span>Windows 10/11 · x64</span>
+        <span class="sha" id="sha" title="">SHA-256 проверяется</span>
+      </div>
+      <p class="warn">
+        Использование стороннего ПО может нарушать правила игры. Chapman не меняет геймплей,
+        но используйте его на свой риск.
+      </p>
+    </div>
+    <div class="hero-art">
+      <img src="splash-wide.png" alt="Chapman для ROB RUN">
+    </div>
+  </section>
+
+  <section class="section wrap" id="features">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Что внутри</p>
+        <h2>Один лаунчер вместо десяти модов</h2>
+      </div>
+      <p>Выбирай косметику, нажимай «Применить» и запускай игру кнопкой «Играть». Chapman сам соберёт нужные файлы.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 4 7v5h3v8h10v-8h3V7l-4-3c0 2-2 3-4 3S8 6 8 4Z"/></svg></div>
+        <h3>Гардероб</h3>
+        <p>Верх, низ, обувь и шапки. Свои образы и 3D-просмотр перед установкой.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+        <h3>Прицел</h3>
+        <p>Точка или крестик, размер, толщина, обводка и цвет. Работает в бою.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 19l7-6M8 21l7-6M14 21l7-6"/><circle cx="19" cy="5" r="2" fill="currentColor" stroke="none"/></svg></div>
+        <h3>Эффекты</h3>
+        <p>Чёрные или белые трассеры. Кресты при попадании по игрокам.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h5l2-3h6l1 1h4v3h-6l-1 2H9l-1 3H5l1-3H3z"/><path d="M9 11V9h4"/></svg></div>
+        <h3>Оружие</h3>
+        <p>Ганпак Phantom GTA на все стволы: модели, материалы и текстуры.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h6M7 13h3M16 9h1M16 13h1"/></svg></div>
+        <h3>Интерфейс</h3>
+        <p>Цвета полосок здоровья и брони. HUD по центру или снизу.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h3M13 17h7"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg></div>
+        <h3>Графика и FPS</h3>
+        <p>Цветокоррекция, отключение лишних эффектов, низкие тени и «Максимум FPS».</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.3 2A3.5 3.5 0 0 0 6 18Z"/></svg></div>
+        <h3>Небо</h3>
+        <p>Пресеты неба и погоды: закат, ночь, туман, звёзды и гроза.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.2 4.2 5.2 7.2 5.2 10a5.2 5.2 0 0 1-10.4 0C6.8 10.2 8.8 7.2 12 3Z"/><path d="M9.5 14.2c.2 1.6 1.2 2.6 2.8 2.9"/></svg></div>
+        <h3>Тату</h3>
+        <p>Блэкворк и другие татуировки на тело. Только клиентская косметика.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="showcase">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Как это выглядит</p>
+        <h2>Скины, а не читы</h2>
+      </div>
+      <p>Меняется только внешний вид. Прицел, трассеры и модели видны только тебе — на геймплей и других игроков это не влияет.</p>
+    </div>
+    <div class="showcase">
+      <div class="shot contain">
+        <img src="gunpack.jpg" alt="Ганпак Phantom GTA">
+        <div class="caption">
+          <h3>Phantom GTA</h3>
+          <p>Модели и текстуры оружия из ANYKDOT</p>
+        </div>
+      </div>
+      <div class="shot tattoo">
+        <img src="blackwork-preview.png" alt="Татуировка Blackwork">
+        <div class="caption">
+          <h3>Blackwork</h3>
+          <p>Татуировки на руки, плечи и шею</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="install">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Установка</p>
+        <h2>Четыре шага</h2>
+      </div>
+      <p>Никаких ручных замен файлов. Chapman сам находит игру и собирает образ.</p>
+    </div>
+    <div class="install-grid">
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <h3>Скачай Chapman.exe</h3>
+            <p>Один файл для Windows 10/11 x64. Установка не нужна.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <h3>Запусти и укажи игру</h3>
+            <p>Обычно ROB RUN находится сам. Если нет — выбери папку игры в настройках.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <h3>Выбери косметику</h3>
+            <p>Гардероб, прицел, эффекты, оружие, HUD, графика и небо. Нажми «Применить».</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <div>
+            <h3>Запускай через «Играть»</h3>
+            <p>Игра должна быть закрыта. Дальше Chapman сам подключит собранные файлы.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="note">
+        <h3>Что нужно</h3>
+        <p>Windows 10/11 x64 и установленный ROB RUN. Размер приложения — около 72 МБ.</p>
+        <p>Если нужен WinFsp, Chapman предложит установить его сам.</p>
+        <p>Обновления проверяются автоматически через <a href="update.json">update.json</a>.</p>
+        <p><a href="https://github.com/kyoudari/Chapman/releases" target="_blank" rel="noopener">Все версии на GitHub →</a></p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section wrap" id="faq">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Вопросы</p>
+        <h2>Коротко о главном</h2>
+      </div>
+    </div>
+    <div class="faq-grid">
+      <details>
+        <summary>Это безопасно?</summary>
+        <p>Chapman не меняет геймплей и не даёт преимуществ. Но использование стороннего ПО может нарушать правила ROB RUN — используй на свой риск.</p>
+      </details>
+      <details>
+        <summary>Другие игроки видят мои скины?</summary>
+        <p>Нет. Гардероб, прицел, трассеры, ганпак и графика видны только тебе.</p>
+      </details>
+      <details>
+        <summary>Нужен ли Steam?</summary>
+        <p>Да, ROB RUN должен быть установлен. Chapman находит папку игры автоматически.</p>
+      </details>
+      <details>
+        <summary>Как обновляться?</summary>
+        <p>Приложение само проверяет новую версию. Также новую версию всегда можно скачать с этой страницы или из GitHub Releases.</p>
+      </details>
+      <details>
+        <summary>Windows показывает предупреждение</summary>
+        <p>Файл не имеет платной цифровой подписи, поэтому SmartScreen может предупредить. Скачивай только с официального GitHub-репозитория.</p>
+      </details>
+      <details>
+        <summary>Где каталог скинов?</summary>
+        <p><a href="catalog/">Открыть каталог Chapman →</a></p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="small">
+      <strong>Chapman</strong> — неофициальный клиент косметики для ROB RUN. Не связан с разработчиками игры.
+      Использование стороннего ПО — на ваш риск.
+    </div>
+    <div>
+      <a href="https://github.com/kyoudari/Chapman" target="_blank" rel="noopener">GitHub</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/kyoudari/Chapman/releases" target="_blank" rel="noopener">Releases</a>
+      &nbsp;·&nbsp;
+      <a href="catalog/">Каталог</a>
+      &nbsp;·&nbsp;
+      <span>© 2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var download = document.getElementById("download");
+    var version = document.getElementById("version");
+    var sha = document.getElementById("sha");
+    fetch("update.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (data.url) download.href = data.url;
+        if (data.version) version.textContent = "Версия " + data.version;
+        if (data.sha256) {
+          sha.textContent = "SHA-256 " + data.sha256.slice(0, 12) + "…";
+          sha.title = data.sha256;
+        }
+      })
+      .catch(function () { /* остаются ссылки на GitHub Releases */ });
+  })();
+</script>
+
+</body>
+</html>
