@@ -39,7 +39,7 @@
       <div class="download-row">
         <a class="btn primary" id="download" href="https://github.com/kyoudari/Chapman/releases/latest">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
-          Скачать для Windows
+          <span id="download-label">Скачать для Windows</span>
         </a>
         <a class="btn ghost" href="#install">Как установить</a>
       </div>
@@ -240,15 +240,22 @@
   </div>
 </footer>
 
+<script src="auth-config.js"></script>
 <script>
   (function () {
     var download = document.getElementById("download");
+    var downloadLabel = document.getElementById("download-label");
     var version = document.getElementById("version");
     var sha = document.getElementById("sha");
+    var authUrl = (window.CHAPMAN_AUTH_URL || "").trim();
+    if (authUrl) {
+      download.href = authUrl;
+      downloadLabel.textContent = "Скачать через Telegram";
+    }
     fetch("update.json?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { return r.json(); })
       .then(function (data) {
-        if (data.url) download.href = data.url;
+        if (data.url && !authUrl) download.href = data.url;
         if (data.version) version.textContent = "Версия " + data.version;
         if (data.sha256) {
           sha.textContent = "SHA-256 " + data.sha256.slice(0, 12) + "…";
