@@ -1,6 +1,6 @@
 {
   "name": "Гардероб Chapman",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "masks": {
     "tee": {
       "top": "masks/tee_top.png",
@@ -102,42 +102,6 @@
         "items/shorty-dd/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
         "items/shorty-dd/preview.png": "bfdf71dd67f3b7e1686906d3aa4c605cc841678d0871892be74908fc6f4ed459",
         "items/shorty-dd/garment.glb": "95bb8402504a19ea2cbe56deae5db87950bc01cee91af35e563706652662016d"
-      }
-    },
-    {
-      "id": "nord-black",
-      "name": "Nord — чёрная",
-      "part": "head",
-      "author": "ANYKDOT",
-      "version": 1,
-      "preview": "items/nord-black/preview.png",
-      "cover": false,
-      "garment": "items/nord-black/garment.akmesh",
-      "textures": {
-        "tee": "items/nord-black/tee.png"
-      },
-      "sha256": {
-        "items/nord-black/tee.png": "e70bce40f5080cdd7a9adfd5ca3deef1af03a224dc659a0b3b782c568c82e00f",
-        "items/nord-black/garment.akmesh": "67b1ce47fd8d89492ec01678eb98e626208d5826f3f420bea4598d4fcc1ed981",
-        "items/nord-black/preview.png": "f91556c1953beb93a9026fe308c6da4788884c291f70e18c8fb9bd6c4301b45b"
-      }
-    },
-    {
-      "id": "nord-white",
-      "name": "Nord — белая",
-      "part": "head",
-      "author": "ANYKDOT",
-      "version": 1,
-      "preview": "items/nord-white/preview.png",
-      "cover": false,
-      "garment": "items/nord-white/garment.akmesh",
-      "textures": {
-        "tee": "items/nord-white/tee.png"
-      },
-      "sha256": {
-        "items/nord-white/tee.png": "6d2de2f77a532165e15e3240ba0a4436d303e197f7dfcf843c1d3d52c2d35fed",
-        "items/nord-white/garment.akmesh": "67b1ce47fd8d89492ec01678eb98e626208d5826f3f420bea4598d4fcc1ed981",
-        "items/nord-white/preview.png": "31e7499405fba2ff718d8453efc44f135b684a86af5b25048040c5dd11d7c314"
       }
     }
   ],
