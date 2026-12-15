@@ -1,6 +1,6 @@
 {
   "name": "Гардероб Chapman",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "masks": {
     "tee": {
       "top": "masks/tee_top.png",
@@ -48,6 +48,24 @@
         "items/hudi-korn-3d/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
         "items/hudi-korn-3d/preview.png": "bfdf71dd67f3b7e1686906d3aa4c605cc841678d0871892be74908fc6f4ed459",
         "items/hudi-korn-3d/garment.glb": "23e86ec89ed431e0181324db05f033719b624cb91bf8ad480a1f2d5f293fb995"
+      }
+    },
+    {
+      "id": "hudi-jesus-3d",
+      "name": "Худи Jesus (3D)",
+      "part": "top",
+      "author": "Chapman",
+      "version": 1,
+      "preview": "items/hudi-jesus-3d/preview.png",
+      "cover": false,
+      "garment": "items/hudi-jesus-3d/garment.glb",
+      "textures": {
+        "tee": "items/hudi-jesus-3d/tee.png"
+      },
+      "sha256": {
+        "items/hudi-jesus-3d/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
+        "items/hudi-jesus-3d/preview.png": "4bbd0e272620ab1199806f21d0e23d22d885ac0537daf76f3ab8c1886c92f090",
+        "items/hudi-jesus-3d/garment.glb": "3d89634fee64dabe2f6637307d358b886154d3d342d3b24b3a89e4b8dc2b6e80"
       }
     },
     {
