@@ -15,42 +15,6 @@
   },
   "items": [
     {
-      "id": "dzhinsy-3d",
-      "name": "Джинсы (3D)",
-      "part": "bottom",
-      "author": "Chapman",
-      "version": 1,
-      "preview": "items/dzhinsy-3d/preview.png",
-      "cover": false,
-      "garment": "items/dzhinsy-3d/garment.glb",
-      "textures": {
-        "tee": "items/dzhinsy-3d/tee.png"
-      },
-      "sha256": {
-        "items/dzhinsy-3d/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
-        "items/dzhinsy-3d/preview.png": "bfdf71dd67f3b7e1686906d3aa4c605cc841678d0871892be74908fc6f4ed459",
-        "items/dzhinsy-3d/garment.glb": "691aadb0746a0e36acaa0fe72024667fb04bfb0eb26d456e6019bf5de59f35a6"
-      }
-    },
-    {
-      "id": "hudi-korn-3d",
-      "name": "Худи Korn (3D)",
-      "part": "top",
-      "author": "Chapman",
-      "version": 1,
-      "preview": "items/hudi-korn-3d/preview.png",
-      "cover": false,
-      "garment": "items/hudi-korn-3d/garment.glb",
-      "textures": {
-        "tee": "items/hudi-korn-3d/tee.png"
-      },
-      "sha256": {
-        "items/hudi-korn-3d/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
-        "items/hudi-korn-3d/preview.png": "bfdf71dd67f3b7e1686906d3aa4c605cc841678d0871892be74908fc6f4ed459",
-        "items/hudi-korn-3d/garment.glb": "23e86ec89ed431e0181324db05f033719b624cb91bf8ad480a1f2d5f293fb995"
-      }
-    },
-    {
       "id": "hudi-jesus-3d",
       "name": "Худи Jesus (3D)",
       "part": "top",
@@ -102,24 +66,6 @@
         "items/rvanye-dzhinsy-3d/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
         "items/rvanye-dzhinsy-3d/preview.png": "b5a5799c1611097aae1559ff65e683c4a9ce9b35be01f45b95cbddf300439da9",
         "items/rvanye-dzhinsy-3d/garment.glb": "c20790c1cfe9e00784c64ccc1bf5c4f822ce14bd1523e7637204c0bb7d1a3e6f"
-      }
-    },
-    {
-      "id": "shorty-dd",
-      "name": "Шорты DD (3D)",
-      "part": "bottom",
-      "author": "Chapman",
-      "version": 1,
-      "preview": "items/shorty-dd/preview.png",
-      "cover": false,
-      "garment": "items/shorty-dd/garment.glb",
-      "textures": {
-        "tee": "items/shorty-dd/tee.png"
-      },
-      "sha256": {
-        "items/shorty-dd/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
-        "items/shorty-dd/preview.png": "bfdf71dd67f3b7e1686906d3aa4c605cc841678d0871892be74908fc6f4ed459",
-        "items/shorty-dd/garment.glb": "95bb8402504a19ea2cbe56deae5db87950bc01cee91af35e563706652662016d"
       }
     }
   ],
