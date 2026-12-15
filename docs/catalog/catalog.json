@@ -15,6 +15,24 @@
   },
   "items": [
     {
+      "id": "dzhinsy-gothic-3d",
+      "name": "Готические джинсы (3D)",
+      "part": "bottom",
+      "author": "Chapman",
+      "version": 1,
+      "preview": "items/dzhinsy-gothic-3d/preview.png",
+      "cover": false,
+      "garment": "items/dzhinsy-gothic-3d/garment.glb",
+      "textures": {
+        "tee": "items/dzhinsy-gothic-3d/tee.png"
+      },
+      "sha256": {
+        "items/dzhinsy-gothic-3d/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
+        "items/dzhinsy-gothic-3d/preview.png": "a5fb49e78441670c3c1ee36aa073d28a48469a0c8d3866f53c17a350e07ad70e",
+        "items/dzhinsy-gothic-3d/garment.glb": "37093f00198add9be2d8429ed8f760120c73b20f3cc110abb1fba4e7069a77f1"
+      }
+    },
+    {
       "id": "hudi-jesus-3d",
       "name": "Худи Jesus (3D)",
       "part": "top",
