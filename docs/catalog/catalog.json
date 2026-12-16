@@ -1,6 +1,6 @@
 {
   "name": "Гардероб Chapman",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "masks": {
     "tee": {
       "top": "masks/tee_top.png",
@@ -30,6 +30,24 @@
         "items/dzhinsy-gothic-3d/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
         "items/dzhinsy-gothic-3d/preview.png": "a5fb49e78441670c3c1ee36aa073d28a48469a0c8d3866f53c17a350e07ad70e",
         "items/dzhinsy-gothic-3d/garment.glb": "37093f00198add9be2d8429ed8f760120c73b20f3cc110abb1fba4e7069a77f1"
+      }
+    },
+    {
+      "id": "hudi-gthic-3d",
+      "name": "Худи GTHIC Skeleton (3D)",
+      "part": "top",
+      "author": "Chapman",
+      "version": 1,
+      "preview": "items/hudi-gthic-3d/preview.png",
+      "cover": false,
+      "garment": "items/hudi-gthic-3d/garment.glb",
+      "textures": {
+        "tee": "items/hudi-gthic-3d/tee.png"
+      },
+      "sha256": {
+        "items/hudi-gthic-3d/tee.png": "baab5d7fab961cc09b7510c3ce653aed1d5d85994229b169b743b8df95b47525",
+        "items/hudi-gthic-3d/preview.png": "0c1886cce210d1b4bcd65e96d82cbbdd8f1fd7ab1e714584cfb05842f4944d8d",
+        "items/hudi-gthic-3d/garment.glb": "86b60ca7cef2219be7c560d4e71cef84352cf156bb768232de4a6f71434dae48"
       }
     },
     {
@@ -93,6 +111,22 @@
     "masks/tee_shoes.png": "5478c48799c07e7391436687071bac063f842f0ea90fb728fb991d5a5b72049f",
     "masks/robe_top.png": "617131487a679f43f86f9f7c5412e61850ec5d240ae820e755aa074170d014d8",
     "masks/robe_bottom.png": "e05ea7f720673384556e3b8245050432985d9d45d967570c119228ca8f27ac9d",
-    "masks/robe_shoes.png": "056146efacd18484a8b39d6f14af8ae2261add4a40a9c1cac65f7f2a26c04360"
-  }
+    "masks/robe_shoes.png": "056146efacd18484a8b39d6f14af8ae2261add4a40a9c1cac65f7f2a26c04360",
+    "sounds/hit-body/click-ix.wav": "ab128051a0a518f3636add803e43011d25179d5dd9a3447ac733c23998d66cbb",
+    "sounds/hit-head/iskra.wav": "4f3e91cee3dfd59af70229b0615ab317a219e2de30124c02b2a78781e7727bcd"
+  },
+  "sounds": [
+    {
+      "id": "click-ix",
+      "group": "body",
+      "name": "Щелчок IX",
+      "file": "sounds/hit-body/click-ix.wav"
+    },
+    {
+      "id": "iskra",
+      "group": "head",
+      "name": "Искра",
+      "file": "sounds/hit-head/iskra.wav"
+    }
+  ]
 }
